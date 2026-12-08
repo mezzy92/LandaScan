@@ -1,6 +1,9 @@
-# Demo
+# LandaScan Demo
 
-A short walkthrough of the tool running end to end.
+# Project Overview
+
+LandaScan is an AI-powered security log triage tool that analyzes log files using a Qwen language model. It classifies events as BENIGN, SUSPICIOUS, or MALICIOUS, generates CSV and JSON reports, and creates detection rules from suspicious findings.
+
 
 ## Record a short demo (2 to 3 minutes)
 Show these steps on screen (a screen recording, or a few clear screenshots):
