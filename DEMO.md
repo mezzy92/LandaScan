@@ -5,32 +5,39 @@
 LandaScan is an AI-powered security log triage tool that analyzes log files using a Qwen language model. It classifies events as BENIGN, SUSPICIOUS, or MALICIOUS, generates CSV and JSON reports, and creates detection rules from suspicious findings.
 
 
-## Record a short demo (2 to 3 minutes)
-Show these steps on screen (a screen recording, or a few clear screenshots):
+## Instructions and Screenshots
 
-1. Install and configure:
+1. Screenshot 1: Install and Configure
    ```
    pip install -r requirements.txt
    export QWEN_BASE_URL="http://your-server:8000/v1"
    export QWEN_API_KEY="your-api-key"
    ```
-2. Show the help so viewers see the options:
+2. Screenshot 2: Help Output
    ```
    python logtriage.py --help
    ```
-3. Run it on a real log and generate a rule:
+3. Screenshot 3: Full Tool Run
    ```
    python logtriage.py --input ssh_auth_log.txt --output results.csv --rule sigma --rule-out rule.txt
    ```
-4. Open `results.csv` and `rule.txt` to show the output.
-5. Run the tests to show they pass:
+4. Screenshot 4: Output Files
+   Open `results.csv` and `rule.txt` to show the output.
+   
+6. Screenshot 5: Tests Passing
    ```
    python -m pytest
    ```
-6. Run the Semgrep static analysis scan:
+7. Screenshot 6: Semgrep Scan
+   Run the Semgrep static analysis scan
    ```
    semgrep scan --config auto logtriage.py
    ```
+8. Screenshot 8: GitHub Actions
+   GitHub Actions:
+      Repository: LandaScan
+      Actions tab
+      Green ✅ Success
 
 ## Example run
 
@@ -45,5 +52,7 @@ Wrote triage_results.csv
 Wrote rule.txt
 ```
 
-Put your recording link (or screenshots) here, plus one or two sentences about
-what the tool does and what you would improve next.
+# Future Improvements
+
+Future improvements would include support for additional log formats, confidence scoring for classifications, and direct integration with SIEM platforms such as Microsoft Sentinel and Splunk.
+
